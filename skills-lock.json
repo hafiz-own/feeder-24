@@ -1,0 +1,77 @@
+{
+  "version": 2,
+  "skills": {
+    "colab-operator": {
+      "source": "googlecolab/google-colab-cli",
+      "commit": "7370b25f953a3f9a29f925a85607359f2f05d749",
+      "sourceType": "github",
+      "skillPath": "skills/colab-operator/SKILL.md",
+      "computedHash": "4b0d4eb91d27e2894f2b7c38c01df087cfc56aa6068c5e99cf2a035a4ac94e9d",
+      "installMode": "copy"
+    },
+    "developing-with-streamlit": {
+      "source": "streamlit/agent-skills",
+      "commit": "c69a265613f17cdd69d42e6f67b704214178fae5",
+      "sourceType": "github",
+      "skillPath": "developing-with-streamlit/SKILL.md",
+      "computedHash": "f3a8a72566b27db4972db92d23cb59a944c10c9c5769f6bfb35d295472cdf397",
+      "installMode": "copy"
+    },
+    "kaggle-cli": {
+      "source": "Kaggle/kaggle-cli",
+      "commit": "09aeefa111fa702b91f923b7858289c7f1e47b7b",
+      "sourceType": "github",
+      "skillPath": "skills/SKILL.md",
+      "computedHash": "d0d8a6c2c5e65678b920c0202dac004b3bc5d310159d2074168e867ca411e29f",
+      "installMode": "copy"
+    },
+    "polars": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "commit": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "sourceType": "github",
+      "skillPath": "skills/polars/SKILL.md",
+      "computedHash": "50a5e4cc0b51b17399a074276bd0ab2fe9f1f98871a6dd4867b4bec064e81db3",
+      "installMode": "copy"
+    },
+    "scikit-learn": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "commit": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "sourceType": "github",
+      "skillPath": "skills/scikit-learn/SKILL.md",
+      "computedHash": "072badf63201170ce6ffde828585222bca78b5551cf8e02e10bb8430ab602f1b",
+      "installMode": "copy"
+    },
+    "seaborn": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "commit": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "sourceType": "github",
+      "skillPath": "skills/seaborn/SKILL.md",
+      "computedHash": "8a71ef90453132e9db69d9cabf54303aa943b676ca98b213b4506b25ff0d94e5",
+      "installMode": "copy"
+    },
+    "shap": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "commit": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "sourceType": "github",
+      "skillPath": "skills/shap/SKILL.md",
+      "computedHash": "1b6b226c6f02a9c8287a2151396ee27b289eabc7d990f7157a9fabe37706926a",
+      "installMode": "copy"
+    },
+    "statistical-analysis": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "commit": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "sourceType": "github",
+      "skillPath": "skills/statistical-analysis/SKILL.md",
+      "computedHash": "7428d347cfe2f52324cba1aaf30031fc480d47a65dfb932879ec25ca5c7eac7f",
+      "installMode": "copy"
+    },
+    "transformers": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "commit": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "sourceType": "github",
+      "skillPath": "skills/transformers/SKILL.md",
+      "computedHash": "c674d706f8b1e674caba8d0f3a48fa90d01cfa9b7f4cfabe29dcc8fe2170acb8",
+      "installMode": "copy"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# secrets
+.env
+.env.*
+kaggle.json
+.claude/settings.local.json
+
+# data and training output (anchored so source folders with these names are kept)
+/data/
+/models/
+/outputs/
+catboost_info/
+*.zip
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.joblib
+*.pkl
+*.cbm
+
+# frontend
+node_modules/
+techno-frontend/dist/
+*.tsbuildinfo

@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #07080a;
+    --bg-surface: #0e1014;
+    --bg-elevated: #14171d;
+    --border-hairline: rgba(244, 243, 238, 0.1);
+    --text-ivory: #f4f3ee;
+    --text-muted: #8b8f99;
+    --accent-volt: #e8ff3b;
+    --accent-cyan: #00f0ff;
+    --accent-crimson: #ff3b30;
+    --accent-emerald: #10b981;
+
+    --theme-bg-root: #07080a;
+    --theme-bg-card: #0e1014;
+    --theme-bg-elevated: #14171d;
+    --theme-bg-input: #07080a;
+    --theme-border: rgba(244, 243, 238, 0.1);
+    --theme-border-strong: rgba(244, 243, 238, 0.18);
+    --theme-text-primary: #f4f3ee;
+    --theme-text-secondary: #8b8f99;
+    --theme-grid-line: rgba(244, 243, 238, 0.04);
+  }
+
+  html.light {
+    --bg-obsidian: #f6f8fb;
+    --bg-surface: #ffffff;
+    --bg-elevated: #edf2f7;
+    --border-hairline: rgba(15, 23, 42, 0.08);
+    --text-ivory: #0f172a;
+    --text-muted: #64748b;
+    --accent-volt: #15803d;
+    --accent-cyan: #0284c7;
+    --accent-crimson: #dc2626;
+    --accent-emerald: #059669;
+
+    --theme-bg-root: #f6f8fb;
+    --theme-bg-card: #ffffff;
+    --theme-bg-elevated: #f1f5f9;
+    --theme-bg-input: #f8fafc;
+    --theme-border: rgba(15, 23, 42, 0.08);
+    --theme-border-strong: rgba(15, 23, 42, 0.16);
+    --theme-text-primary: #0f172a;
+    --theme-text-secondary: #64748b;
+    --theme-grid-line: rgba(15, 23, 42, 0.035);
+  }
+
+  html {
+    background-color: var(--theme-bg-root);
+    color: var(--theme-text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: auto;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--theme-bg-root);
+  }
+}
+
+.font-display {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Telemetry Grid Background using CSS variable for crisp dark & light theme */
+.bg-telemetry-grid {
+  background-image:
+    linear-gradient(to right, var(--theme-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--theme-grid-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle film grain */
+.noise-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+html.light .noise-overlay {
+  opacity: 0.015;
+}
+
+/* Theme-aware overrides for light mode */
+html.light .bg-\[\#0E1014\] {
+  background-color: #ffffff !important;
+}
+html.light .bg-\[\#14171D\] {
+  background-color: #f1f5f9 !important;
+}
+html.light .bg-\[\#07080A\] {
+  background-color: #f8fafc !important;
+}
+html.light .text-\[\#F4F3EE\] {
+  color: #0f172a !important;
+}
+html.light .text-\[\#8B8F99\] {
+  color: #475569 !important;
+}
+html.light .border-\[\#F4F3EE\]\/8,
+html.light .border-\[\#F4F3EE\]\/10,
+html.light .border-\[\#F4F3EE\]\/12,
+html.light .border-\[\#F4F3EE\]\/15,
+html.light .border-\[\#F4F3EE\]\/20 {
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+html.light .divide-\[\#F4F3EE\]\/8 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+html.light .border-t-\[\#F4F3EE\]\/6,
+html.light .border-t-\[\#F4F3EE\]\/10 {
+  border-top-color: rgba(15, 23, 42, 0.1) !important;
+}
+html.light .border-b-\[\#F4F3EE\]\/6,
+html.light .border-b-\[\#F4F3EE\]\/8,
+html.light .border-b-\[\#F4F3EE\]\/10,
+html.light .border-b-\[\#F4F3EE\]\/12 {
+  border-bottom-color: rgba(15, 23, 42, 0.1) !important;
+}
+html.light footer {
+  background-color: #ffffff !important;
+  border-top-color: rgba(15, 23, 42, 0.1) !important;
+}
+html.light footer .text-white {
+  color: #0f172a !important;
+}
+html.light .shadow-2xl {
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Force black background for yellow and neon cyan badge elements in both themes */
+.badge-neon-black,
+html.light .badge-neon-black {
+  background-color: #000000 !important;
+}
+
+/* Ensure bright, high-contrast text on black badges in light mode */
+html.light .badge-neon-black .text-\[\#E8FF3B\],
+html.light .badge-neon-black.text-\[\#E8FF3B\] {
+  color: #E8FF3B !important;
+}
+html.light .badge-neon-black .text-\[\#00F0FF\],
+html.light .badge-neon-black.text-\[\#00F0FF\] {
+  color: #00F0FF !important;
+}
+html.light .badge-neon-black .text-\[\#8B8F99\],
+html.light .badge-neon-black.text-\[\#8B8F99\] {
+  color: #94a3b8 !important;
+}
+
+/* Force black text for shedding matrix cell buttons in light mode */
+html.light .matrix-cell-btn {
+  color: #000000 !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--theme-bg-root);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--theme-text-secondary);
+  border-radius: 999px;
+  opacity: 0.3;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-volt);
+}
+
+/* Kinetic mask reveal utility */
+.char-mask {
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: bottom;
+}
